@@ -25,7 +25,7 @@ export async function addPerson(contract: Contract, name: string, age: number): 
         }),
     )
     const result = utf8Decoder.decode(resultBytes);
-    console.log(`Add Person: Transaction submit successful, result: ${result}`);
+    console.log(`Add Person: Transaction submit successful`);
     return result;
 }
 
